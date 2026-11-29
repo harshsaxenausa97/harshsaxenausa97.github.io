@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Projects | Harsh Saxena (github.com/harshsaxenausa97)</title>
+  <meta name="description" content="Official GitHub projects and repositories by Harsh Saxena: Worker-ETL, Sales Prediction, NLP Text Mining, Networking, Operating Systems, and Java Applications.">
+  <meta name="keywords" content="Harsh Saxena GitHub, Harsh Saxena Projects, Worker-ETL, Predict-Sales-by-Advertising-Ads, INFO585 NLP">
+  <meta name="author" content="Harsh Saxena">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://harshsaxenausa97.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GitHub Projects | Harsh Saxena">
+  <meta property="og:description" content="Official GitHub repositories and code projects by Harsh Saxena across ETL, ML, Systems, and Software.">
+  <meta property="og:url" content="https://harshsaxenausa97.github.io/projects.html">
+  <meta property="og:image" content="https://harshsaxenausa97.github.io/assets/images/Harsh_Saxena.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/Harsh_Saxena.jpg" alt="Harsh Saxena" class="brand-avatar">
+        <span>Harsh Saxena</span>
+        <span class="brand-badge">GitHub</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html" class="nav-link"><i class="fas fa-user"></i> About Me</a>
+        <a href="skills.html" class="nav-link"><i class="fas fa-code"></i> Skills</a>
+        <a href="education.html" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a>
+        <a href="projects.html" class="nav-link active"><i class="fab fa-github"></i> GitHub Projects</a>
+        <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact Me</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="assets/docs/Harsh_Saxena_Updated_Resume_2026.pdf" download="Harsh_Saxena_Resume.pdf" class="btn btn-primary btn-sm">
+          <i class="fas fa-file-arrow-down"></i> Resume
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i class="fab fa-github"></i> github.com/harshsaxenausa97</span>
+          <h1 class="section-title">My GitHub <span class="text-gradient">Repositories</span></h1>
+          <p class="section-description">
+            Explore my official repositories directly from GitHub (<a href="https://github.com/harshsaxenausa97?tab=repositories" target="_blank" rel="noopener" style="color: var(--accent-cyan); text-decoration: underline; font-weight: 600;">github.com/harshsaxenausa97</a>), spanning data engineering ETL pipelines, predictive ML models, distributed systems, operating systems, and full-stack software.
+          </p>
+          <div style="margin-top: 18px;">
+            <a href="https://github.com/harshsaxenausa97?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-github"></i> View All Repositories on GitHub <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div style="max-width: 600px; margin: 0 auto 28px auto;">
+          <div style="position: relative;">
+            <i class="fas fa-search" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+            <input type="text" id="projectSearch" class="form-control" placeholder="Search by repo name, technology (Python, Java, SQL, C, PHP), or domain..." style="padding-left: 44px;">
+          </div>
+        </div>
+
+        <div class="project-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Repositories (13)</button>
+          <button class="filter-btn" data-filter="data-etl">Data Engineering & ETL</button>
+          <button class="filter-btn" data-filter="data-ml">Machine Learning & Analytics</button>
+          <button class="filter-btn" data-filter="python-systems">Python & Distributed Systems</button>
+          <button class="filter-btn" data-filter="software-eng">Software Engineering (Java / C / PHP)</button>
+        </div>
+
+        <div id="noProjectsFound" style="display: none; text-align: center; padding: 40px; color: var(--text-muted);">
+          <i class="fas fa-search" style="font-size: 2rem; margin-bottom: 12px; display: block;"></i>
+          No repositories found matching your search. Try adjusting the keywords or selected category.
+        </div>
+
+        <!-- 14 Official GitHub Repositories Grid -->
+        <div class="projects-grid">
+
+          <!-- 1. Worker-ETL -->
+          <div class="glass-card project-card" data-category="data-etl python-systems">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-emerald"><i class="fas fa-database"></i> Data Engineering</span>
+                <span class="badge badge-cyan"><i class="fab fa-python"></i> Python & SQL</span>
+              </div>
+              <h3 class="project-title">Worker-ETL</h3>
+              <p class="project-desc">
+                Automated database ETL framework that extracts worker and employee transactional records across MySQL and ODBC connections, transforms and cleans schema attributes, and loads them into a target data warehouse using optimized SQL batch queries.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-code-branch"></i> Core Modules</div>
+                <div class="metric-val"><code>etl.py</code>, <code>sql_queries.py</code>, <code>main.py</code>, <code>db_credentials.py</code></div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">MySQL Connector</span>
+                <span class="skill-tag">PyODBC</span>
+                <span class="skill-tag">Data Warehousing</span>
+                <span class="skill-tag">ETL Automation</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/Worker-ETL" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                harshsaxenausa97/Worker-ETL
+              </span>
+            </div>
+          </div>
+
+          <!-- 2. Predict-Sales-by-Advertising-Ads -->
+          <div class="glass-card project-card" data-category="data-ml">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-indigo"><i class="fas fa-chart-line"></i> Machine Learning</span>
+                <span class="badge badge-amber"><i class="fas fa-book"></i> Jupyter Notebook</span>
+              </div>
+              <h3 class="project-title">Predict-Sales-by-Advertising-Ads</h3>
+              <p class="project-desc">
+                Predictive regression analysis evaluating marketing campaign ROI across TV, Radio, and Newspaper channels. Implements exploratory data analysis (EDA), multi-variable correlation matrices, and linear/polynomial regression to forecast revenue impact.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-chart-pie"></i> Analysis Focus</div>
+                <div class="metric-val">Multi-variable regression, feature correlation, and advertising ROI optimization</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Jupyter Notebook</span>
+                <span class="skill-tag">Pandas</span>
+                <span class="skill-tag">Scikit-learn</span>
+                <span class="skill-tag">Matplotlib</span>
+                <span class="skill-tag">Seaborn</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/Predict-Sales-by-Advertising-Ads" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                Predict-Sales-by-Advertising-Ads
+              </span>
+            </div>
+          </div>
+
+          <!-- 3. INFO570-DATA-WRANGLING-ANALYSIS-Python-Term-Project -->
+          <div class="glass-card project-card" data-category="data-ml data-etl">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-cyan"><i class="fas fa-filter"></i> Data Wrangling</span>
+                <span class="badge badge-indigo"><i class="fas fa-users"></i> Attrition Modeling</span>
+              </div>
+              <h3 class="project-title">INFO570 Data Wrangling & Attrition Analysis</h3>
+              <p class="project-desc">
+                Comprehensive data wrangling and predictive classification project investigating Employee Resignation patterns. Features missing data imputation, normalization, outlier detection, and classification models trained on benchmark employee datasets.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-briefcase"></i> Dataset & Scope</div>
+                <div class="metric-val">Train/Test CSV datasets, feature engineering, and executive presentation</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Data Wrangling</span>
+                <span class="skill-tag">Pandas</span>
+                <span class="skill-tag">NumPy</span>
+                <span class="skill-tag">Scikit-learn</span>
+                <span class="skill-tag">HR Analytics</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/INFO570-DATA-WRANGLING-ANALYSIS-Python-Term-Project" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                INFO570-Term-Project
+              </span>
+            </div>
+          </div>
+
+          <!-- 4. INFO585_Final_Group11_Part2 -->
+          <div class="glass-card project-card" data-category="data-ml">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-purple" style="background: rgba(168, 85, 247, 0.15); color: var(--accent-purple);"><i class="fas fa-brain"></i> NLP & Text Mining</span>
+                <span class="badge badge-cyan"><i class="fas fa-chart-pie"></i> Business Data Mining</span>
+              </div>
+              <h3 class="project-title">INFO585 Advanced NLP & Data Mining</h3>
+              <p class="project-desc">
+                Advanced data mining research project applying Natural Language Processing (NLP) techniques for business intelligence. Implements text preprocessing, tokenization, stop-word removal, TF-IDF vectorization, and machine learning text classification.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-file-lines"></i> Core Application</div>
+                <div class="metric-val">Advanced NLP, TF-IDF feature extraction, and predictive business text analytics</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">NLP</span>
+                <span class="skill-tag">Text Mining</span>
+                <span class="skill-tag">TF-IDF</span>
+                <span class="skill-tag">Jupyter Notebook</span>
+                <span class="skill-tag">Scikit-learn</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/INFO585_Final_Group11_Part2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                INFO585_Final_Group11_Part2
+              </span>
+            </div>
+          </div>
+
+          <!-- 5. -csc645-Python-Projects -->
+          <div class="glass-card project-card" data-category="python-systems">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-emerald"><i class="fas fa-network-wired"></i> Networking & Distributed</span>
+                <span class="badge badge-cyan"><i class="fab fa-python"></i> Sockets & P2P</span>
+              </div>
+              <h3 class="project-title">CSC 645 Computer Networks (P2P & TCP)</h3>
+              <p class="project-desc">
+                Socket programming and networking architecture implementations in Python. Includes a decentralized Peer-to-Peer (P2P) network protocol for distributed nodes, as well as a robust centralized multithreaded TCP client-server communication suite.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-diagram-project"></i> Architectures</div>
+                <div class="metric-val">P2P Decentralized Network + TCP Client-Server Centralized Architecture</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Socket Programming</span>
+                <span class="skill-tag">TCP/IP</span>
+                <span class="skill-tag">Multithreading</span>
+                <span class="skill-tag">P2P Architecture</span>
+                <span class="skill-tag">Distributed Systems</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/-csc645-Python-Projects" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                -csc645-Python-Projects
+              </span>
+            </div>
+          </div>
+
+          <!-- 6. csc415-OperatingSystem-Project -->
+          <div class="glass-card project-card" data-category="software-eng">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-amber"><i class="fas fa-microchip"></i> Operating Systems</span>
+                <span class="badge badge-indigo"><i class="fas fa-terminal"></i> C Programming</span>
+              </div>
+              <h3 class="project-title">CSC 415 Hierarchical File System in C</h3>
+              <p class="project-desc">
+                Low-level hierarchical Unix-like file system implementation in C. Designed volume formatters (`fsLow.c`), directory tree hierarchies, file control blocks (FCBs), free space bitmap managers, and custom CLI shell navigation commands.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-gears"></i> Core Modules</div>
+                <div class="metric-val"><code>filesystem.c</code>, <code>commands.c</code>, <code>fsLow.c</code>, Volume formatting</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">C</span>
+                <span class="skill-tag">Operating Systems</span>
+                <span class="skill-tag">File Systems</span>
+                <span class="skill-tag">Memory Management</span>
+                <span class="skill-tag">Linux / Unix</span>
+                <span class="skill-tag">Systems Programming</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/csc415-OperatingSystem-Project" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                csc415-OperatingSystem-Project
+              </span>
+            </div>
+          </div>
+
+          <!-- 7. csc648-RealEstate-Project -->
+          <div class="glass-card project-card" data-category="software-eng">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-rose" style="background: rgba(244, 63, 94, 0.15); color: var(--accent-rose);"><i class="fas fa-city"></i> Full-Stack Web</span>
+                <span class="badge badge-cyan"><i class="fab fa-php"></i> PHP & MySQL</span>
+              </div>
+              <h3 class="project-title">CSC 648 Real Estate Web Application</h3>
+              <p class="project-desc">
+                Full-stack web platform built for property browsing, listing, and filtering. Implements relational database querying with MySQL, user authentication sessions, image asset management, and responsive dynamic frontend views.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-layer-group"></i> Architecture</div>
+                <div class="metric-val">PHP backend, MySQL database, JavaScript interactive UI, and team Git workflow</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">HTML5 / CSS3</span>
+                <span class="skill-tag">Full-Stack</span>
+                <span class="skill-tag">Relational Database</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/csc648-RealEstate-Project" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                csc648-RealEstate-Project
+              </span>
+            </div>
+          </div>
+
+          <!-- 8. csc413-Tankgame -->
+          <div class="glass-card project-card" data-category="software-eng">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-amber"><i class="fas fa-gamepad"></i> Game Development</span>
+                <span class="badge badge-rose" style="background: rgba(244, 63, 94, 0.15); color: var(--accent-rose);"><i class="fab fa-java"></i> Java & OOP</span>
+              </div>
+              <h3 class="project-title">CSC 413 2D Tank Battle Game</h3>
+              <p class="project-desc">
+                Object-Oriented 2D tank combat game programmed in Java with Swing. Features split-screen multiplayer gameplay, collision detection algorithms, health bars, weapon power-ups, custom sprite animations, and full PlantUML class diagrams.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-diagram-project"></i> Design Pattern</div>
+                <div class="metric-val">MVC pattern, event-driven architecture, sprite rendering, and PlantUML models</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">OOP</span>
+                <span class="skill-tag">Java Swing</span>
+                <span class="skill-tag">PlantUML</span>
+                <span class="skill-tag">Collision Detection</span>
+                <span class="skill-tag">Game Design</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/csc413-Tankgame" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                csc413-Tankgame
+              </span>
+            </div>
+          </div>
+
+          <!-- 9. Dictionary-Search -->
+          <div class="glass-card project-card" data-category="software-eng">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-indigo"><i class="fas fa-spell-check"></i> Data Structures</span>
+                <span class="badge badge-rose" style="background: rgba(244, 63, 94, 0.15); color: var(--accent-rose);"><i class="fab fa-java"></i> Java</span>
+              </div>
+              <h3 class="project-title">Dictionary-Search</h3>
+              <p class="project-desc">
+                Interactive dictionary application in Java. Implements hash table indexing, binary search optimization, custom enums for parts of speech, case-insensitive keyword parsing, and formatted definition retrieval.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-magnifying-glass"></i> Performance</div>
+                <div class="metric-val">Fast $O(1)$ definition lookup via hash tables and case-insensitive query parsing</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Data Structures</span>
+                <span class="skill-tag">HashMaps</span>
+                <span class="skill-tag">Enums</span>
+                <span class="skill-tag">Search Algorithms</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/Dictionary-Search" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                Dictionary-Search
+              </span>
+            </div>
+          </div>
+
+          <!-- 10. BMI-Calculator -->
+          <div class="glass-card project-card" data-category="software-eng">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-emerald"><i class="fas fa-heart-pulse"></i> Health Analytics</span>
+                <span class="badge badge-rose" style="background: rgba(244, 63, 94, 0.15); color: var(--accent-rose);"><i class="fab fa-java"></i> Java</span>
+              </div>
+              <h3 class="project-title">BMI-Calculator</h3>
+              <p class="project-desc">
+                Body Mass Index calculation program developed in Java. Accepts both imperial (inches, pounds) and metric (cm, kg) measurements, validates inputs, and categorizes health classifications according to medical standards.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-calculator"></i> Logic</div>
+                <div class="metric-val">Dual measurement conversion, input sanitization, and health index mapping</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Mathematical Logic</span>
+                <span class="skill-tag">Input Validation</span>
+                <span class="skill-tag">Algorithms</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/BMI-Calculator" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                BMI-Calculator
+              </span>
+            </div>
+          </div>
+
+          <!-- 11. Python-Gui-Calculator -->
+          <div class="glass-card project-card" data-category="python-systems">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-cyan"><i class="fas fa-calculator"></i> GUI Applications</span>
+                <span class="badge badge-amber"><i class="fab fa-python"></i> Python Tkinter</span>
+              </div>
+              <h3 class="project-title">Python-Gui-Calculator</h3>
+              <p class="project-desc">
+                Graphical desktop calculator application engineered with Python and Tkinter. Implements an intuitive grid interface, keyboard event handling, robust division-by-zero error handling, and multi-operation mathematical evaluation.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-window-maximize"></i> Interface</div>
+                <div class="metric-val">Tkinter UI, interactive button states, and mathematical string expression parsing</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Tkinter</span>
+                <span class="skill-tag">GUI Design</span>
+                <span class="skill-tag">Event Handling</span>
+                <span class="skill-tag">Desktop App</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/Python-Gui-Calculator" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                Python-Gui-Calculator
+              </span>
+            </div>
+          </div>
+
+          <!-- 12. Roulette -->
+          <div class="glass-card project-card" data-category="python-systems">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-indigo"><i class="fas fa-dice"></i> Simulation & Probability</span>
+                <span class="badge badge-cyan"><i class="fab fa-python"></i> Python</span>
+              </div>
+              <h3 class="project-title">Roulette Simulator</h3>
+              <p class="project-desc">
+                Command-line Monte Carlo casino Roulette simulation in Python. Models statistical wheel spin mechanics, odds calculations across inside and outside bets, balance tracking, and wagering logic.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-percent"></i> Probability Mechanics</div>
+                <div class="metric-val">Odds simulation, random seed distributions, and bankroll tracking algorithms</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Probability</span>
+                <span class="skill-tag">Simulation</span>
+                <span class="skill-tag">Game Logic</span>
+                <span class="skill-tag">Randomization</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/Roulette" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                harshsaxenausa97/Roulette
+              </span>
+            </div>
+          </div>
+
+          <!-- 13. CareerCounseling -->
+          <div class="glass-card project-card" data-category="data-ml">
+            <div class="project-top">
+              <div class="project-header-row">
+                <span class="badge badge-amber"><i class="fas fa-compass"></i> Career Analytics</span>
+                <span class="badge badge-cyan"><i class="fab fa-python"></i> Python</span>
+              </div>
+              <h3 class="project-title">CareerCounseling</h3>
+              <p class="project-desc">
+                Career advisory and counseling framework matching candidate academic backgrounds, analytical competencies, and programming skills with high-growth roles across data science and business analytics.
+              </p>
+              <div class="project-metric-box">
+                <div class="metric-title"><i class="fas fa-graduation-cap"></i> Objective</div>
+                <div class="metric-val">Skill-gap analytics, role pathway recommendation, and competency alignment</div>
+              </div>
+              <div class="project-tags">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Data Analytics</span>
+                <span class="skill-tag">Career Advisory</span>
+                <span class="skill-tag">Skill Mapping</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/harshsaxenausa97/CareerCounseling" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fab fa-github"></i> View Repository
+              </a>
+              <span style="font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">
+                CareerCounseling
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/Harsh_Saxena.jpg" alt="Harsh Saxena" class="brand-avatar" style="width: 36px; height: 36px;">
+          <div>
+            <div style="font-weight: 700; font-size: 1.05rem;">Harsh Saxena</div>
+            <div style="font-size: 0.8rem; color: var(--text-muted);">Data Analyst - AI/ML & Data Engineering</div>
+          </div>
+        </div>
+
+        <div class="footer-social-links">
+          <a href="https://github.com/harshsaxenausa97?tab=repositories" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub Profile">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/harsh-saxena/" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:harsh.saxena.usa@gmail.com" class="social-icon-btn" aria-label="Email Harsh">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+917042467848" class="social-icon-btn" aria-label="Phone Harsh">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Harsh Saxena. All rights reserved.</div>
+        <div>Permanent: Brentwood, CA, USA | Current: Noida, UP, India</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/projects.js"></script>
+</body>
+</html>
